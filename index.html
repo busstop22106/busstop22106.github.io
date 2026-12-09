@@ -16,7 +16,8 @@
 <meta property="og:url" content="https://busstop22106.github.io/">
 <meta property="og:title" content="별자리연구소 — 일상에 도움이 되는 모바일 앱">
 <meta property="og:description" content="사주·성명학·타로 같은 오래된 지혜를 오늘 쓰기 편한 앱으로. '작명별'과 '달의 타로'를 만나보세요.">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://busstop22106.github.io/assets/constellation-lab-emblem.webp">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="별자리연구소 — 일상에 도움이 되는 모바일 앱">
 <meta name="twitter:description" content="사주·성명학·타로 같은 오래된 지혜를 오늘 쓰기 편한 앱으로.">
 
@@ -184,24 +185,16 @@
   .btn .play-glyph { width: 17px; height: 17px; flex: none; }
 
   /* ---------- 히어로 ---------- */
-  .hero { position: relative; overflow: hidden; padding: 72px 0 72px; text-align: center; }
+  .hero { position: relative; overflow: hidden; padding: 52px 0 72px; text-align: center; }
   .hero-inner { display: flex; flex-direction: column; align-items: center; }
-  .emblem { width: min(300px, 72vw); height: auto; }
-  .emblem .twinkle { animation: twinkle 4.5s ease-in-out infinite; }
-  @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
-  .wordmark {
-    margin-top: 28px;
-    font-family: var(--serif); font-weight: 700;
-    font-size: clamp(2.5rem, 8vw, 3.5rem);
-    color: var(--ink); letter-spacing: 0.02em; line-height: 1.15;
+  .emblem {
+    width: min(380px, 84vw);
+    height: auto;
+    border-radius: 28px;
+    -webkit-mask-image: radial-gradient(ellipse 52% 54% at 50% 52%, #000 80%, transparent 100%);
+    mask-image: radial-gradient(ellipse 52% 54% at 50% 52%, #000 80%, transparent 100%);
   }
-  .wordmark-en {
-    margin-top: 10px;
-    font-size: 13px; font-weight: 600;
-    letter-spacing: 0.45em; text-indent: 0.45em;
-    color: var(--gold); text-transform: uppercase;
-  }
-  .rule { display: flex; align-items: center; gap: 12px; margin: 30px 0 26px; color: var(--gold); }
+  .rule { display: flex; align-items: center; gap: 12px; margin: 16px 0 26px; color: var(--gold); }
   .rule::before, .rule::after {
     content: ""; width: 64px; height: 1px;
     background: linear-gradient(90deg, transparent, var(--gold-line));
@@ -369,109 +362,14 @@
   <!-- 히어로 -->
   <section class="hero">
     <div class="wrap hero-inner">
-      <svg class="emblem" viewBox="0 0 360 360" fill="none" role="img" aria-label="금빛 별자리 엠블럼">
-        <defs>
-          <radialGradient id="embGlow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#E3B959" stop-opacity="0.20"/>
-            <stop offset="55%" stop-color="#E3B959" stop-opacity="0.06"/>
-            <stop offset="100%" stop-color="#E3B959" stop-opacity="0"/>
-          </radialGradient>
-          <radialGradient id="nebPurple" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#6E54A8" stop-opacity="0.22"/>
-            <stop offset="100%" stop-color="#6E54A8" stop-opacity="0"/>
-          </radialGradient>
-          <radialGradient id="nebTeal" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#408496" stop-opacity="0.18"/>
-            <stop offset="100%" stop-color="#408496" stop-opacity="0"/>
-          </radialGradient>
-          <path id="sp" d="M0 -10 C 1.4 -2.6 2.6 -1.4 10 0 C 2.6 1.4 1.4 2.6 0 10 C -1.4 2.6 -2.6 1.4 -10 0 C -2.6 -1.4 -1.4 -2.6 0 -10 Z"/>
-        </defs>
-
-        <!-- 은은한 성운 빛 -->
-        <circle cx="118" cy="262" r="86" fill="url(#nebPurple)"/>
-        <circle cx="252" cy="96" r="76" fill="url(#nebTeal)"/>
-        <circle cx="180" cy="180" r="168" fill="url(#embGlow)"/>
-
-        <!-- 위·아래 장식 -->
-        <g stroke="#E3B959" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.9">
-          <path d="M172 24 C 162 13, 148 12, 140 20"/>
-          <path d="M188 24 C 198 13, 212 12, 220 20"/>
-          <path d="M172 336 C 162 347, 148 348, 140 340"/>
-          <path d="M188 336 C 198 347, 212 348, 220 340"/>
-        </g>
-        <use href="#sp" transform="translate(180 18) scale(0.85)" fill="#E3B959"/>
-        <use href="#sp" transform="translate(180 342) scale(0.85)" fill="#E3B959"/>
-        <circle cx="138" cy="21" r="1.8" fill="#E3B959"/>
-        <circle cx="222" cy="21" r="1.8" fill="#E3B959"/>
-        <circle cx="138" cy="339" r="1.8" fill="#E3B959"/>
-        <circle cx="222" cy="339" r="1.8" fill="#E3B959"/>
-
-        <!-- 금빛 링 -->
-        <circle cx="180" cy="180" r="152" stroke="#E3B959" stroke-width="1.6" opacity="0.9"/>
-        <circle cx="180" cy="180" r="141" stroke="#E3B959" stroke-width="1" opacity="0.5"/>
-        <!-- 링 위 방위 별·점 -->
-        <use href="#sp" transform="translate(326.5 180) scale(0.8)" fill="#E3B959"/>
-        <use href="#sp" transform="translate(180 326.5) scale(0.8)" fill="#E3B959"/>
-        <use href="#sp" transform="translate(33.5 180) scale(0.8)" fill="#E3B959"/>
-        <use href="#sp" transform="translate(180 33.5) scale(0.8)" fill="#E3B959"/>
-        <circle cx="283.6" cy="283.6" r="1.8" fill="#E3B959" opacity="0.85"/>
-        <circle cx="76.4" cy="283.6" r="1.8" fill="#E3B959" opacity="0.85"/>
-        <circle cx="76.4" cy="76.4" r="1.8" fill="#E3B959" opacity="0.85"/>
-        <circle cx="283.6" cy="76.4" r="1.8" fill="#E3B959" opacity="0.85"/>
-
-        <!-- 달 위상 표시 -->
-        <g stroke="#E3B959" stroke-width="1.2" opacity="0.8">
-          <circle cx="265" cy="95" r="5" fill="none"/>
-          <circle cx="95" cy="95" r="5" fill="none"/>
-          <circle cx="95" cy="265" r="5" fill="none"/>
-          <circle cx="265" cy="265" r="5" fill="none"/>
-        </g>
-        <circle cx="266.6" cy="93.4" r="1.6" fill="#E3B959" opacity="0.8"/>
-        <circle cx="93.4" cy="96.6" r="1.6" fill="#E3B959" opacity="0.8"/>
-        <circle cx="96.6" cy="266.6" r="1.6" fill="#E3B959" opacity="0.8"/>
-        <circle cx="263.4" cy="263.4" r="1.6" fill="#E3B959" opacity="0.8"/>
-
-        <!-- 별자리 연결선 -->
-        <g stroke="#E3B959" stroke-width="1" stroke-linecap="round" opacity="0.75">
-          <path d="M180 96 L224 130 L198 170 L234 198 L188 218 L150 198 L118 170 L148 132 Z"/>
-          <path d="M188 218 L162 254 L198 270 L230 248 L234 198"/>
-        </g>
-
-        <!-- 별자리 별 -->
-        <g fill="#E3B959">
-          <g class="twinkle">
-            <use href="#sp" transform="translate(180 96) scale(1.6)"/>
-            <circle cx="180" cy="96" r="2.2" fill="#FFF7E0"/>
-          </g>
-          <use href="#sp" transform="translate(224 130) scale(0.9)"/>
-          <use href="#sp" transform="translate(198 170) scale(0.9)"/>
-          <use href="#sp" transform="translate(234 198) scale(0.9)"/>
-          <use href="#sp" transform="translate(188 218) scale(1.0)"/>
-          <use href="#sp" transform="translate(150 198) scale(0.9)"/>
-          <use href="#sp" transform="translate(118 170) scale(0.9)"/>
-          <use href="#sp" transform="translate(148 132) scale(0.9)"/>
-          <use href="#sp" transform="translate(162 254) scale(0.8)"/>
-          <use href="#sp" transform="translate(198 270) scale(0.8)"/>
-          <use href="#sp" transform="translate(230 248) scale(0.8)"/>
-        </g>
-
-        <!-- 흩어진 작은 별 -->
-        <g fill="#EEF1FA">
-          <circle cx="140" cy="110" r="1.4" opacity="0.7"/>
-          <circle cx="250" cy="150" r="1.6" opacity="0.7"/>
-          <circle cx="120" cy="230" r="1.3" opacity="0.6"/>
-          <circle cx="212" cy="302" r="1.5" opacity="0.6"/>
-          <circle cx="100" cy="282" r="1.2" opacity="0.5"/>
-          <circle cx="270" cy="230" r="1.4" opacity="0.6"/>
-          <circle cx="240" cy="90" r="1.2" opacity="0.55"/>
-          <circle cx="90" cy="140" r="1.3" opacity="0.55"/>
-          <circle cx="258" cy="286" r="1.2" opacity="0.5"/>
-          <circle cx="132" cy="298" r="1.2" opacity="0.5"/>
-        </g>
-      </svg>
-
-      <p class="wordmark">별자리연구소</p>
-      <p class="wordmark-en">Constellation Lab</p>
+      <img
+        class="emblem"
+        src="./assets/constellation-lab-emblem.webp"
+        alt="별자리연구소 CONSTELLATION LAB 금빛 별자리 엠블럼"
+        width="1024"
+        height="1024"
+        fetchpriority="high"
+      >
 
       <div class="rule" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
